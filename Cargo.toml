@@ -30,7 +30,7 @@ trauma = "2.3.0"
 url = "2.5.8"
 usvg = "0.46.0"
 uuid = "1.19.0"
-walkdir = "2.4.0"
+walkdir = "3.1.0"
 zip = "8.0.0"
 
 
